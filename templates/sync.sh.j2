@@ -1,0 +1,4 @@
+#!/bin/bash
+cd $HOME
+# Docs on nextcloudcmd: https://docs.nextcloud.com/desktop/3.4/advancedusage.html
+nextcloudcmd -u {{ nextcloud_sync_username }} -p {{ nextcloud_sync_password }} --non-interactive --silent --path {{ nextcloud_sync_remote_folder }} {{ nextcloud_sync_local_folder }} {{ nextcloud_sync_server_url }}

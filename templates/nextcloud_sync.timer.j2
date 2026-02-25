@@ -1,0 +1,9 @@
+[Unit]
+Description=Run sync script
+
+[Timer]
+OnCalendar={{ nextcloud_sync_schedule }}
+RandomizedDelaySec={{ nextcloud_sync_delay }}
+
+[Install]
+WantedBy=timers.target

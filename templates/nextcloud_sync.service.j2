@@ -1,0 +1,9 @@
+[Unit]
+Description=Script to sync local folder with Nextcloud server
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User={{ nextcloud_sync_user }}
+ExecStart={{ nextclouduser.home }}/sync.sh

@@ -1,0 +1,10 @@
+#nextcloud_sync_username: "liwyatan"
+#nextcloud_sync_password: "put your password in an Ansible vault"
+#nextcloud_sync_remote_folder: "/ComputerClub/"
+#nextcloud_sync_local_folder: "cs-club"
+nextcloud_sync_user: "root"
+nextcloud_sync_env_file: ".nextcloud_sync"
+nextcloud_sync_server_url: "https://nextcloud.{{ ansible_domain }}"
+# By default we do this every day staring between 4-7PM local time
+nextcloud_sync_schedule: "*-*-* 16:00:00"
+nextcloud_sync_delay: "3h"
