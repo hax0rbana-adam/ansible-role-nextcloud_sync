@@ -30,7 +30,7 @@
     dest: /etc/systemd/system/nextcloud_sync.timer
     mode: "644"
 
-- name: Enabling and starting sync with Nextcloud to pull down the initial data
+- name: Enabling and starting sync timer
   ansible.builtin.systemd:
     name: nextcloud_sync.timer
     state: started
